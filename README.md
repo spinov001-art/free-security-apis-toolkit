@@ -44,6 +44,17 @@ python toolkit.py
 - [HIBP API](https://dev.to/0012303/have-i-been-pwned-has-a-free-api-check-if-any-email-was-in-a-data-breach-4ce9)
 - [WHOIS/RDAP API](https://dev.to/0012303/theres-a-free-whois-api-look-up-any-domains-registration-data-programmatically-3mg2)
 
+
+## Related Projects
+
+- [Python Supply Chain Scanner](https://github.com/spinov001-art/python-supply-chain-scanner) — Audit npm packages for security risks
+- [Awesome Web Scraping 2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — Curated list of scraping tools and APIs
+- [Free APIs You Didn't Know About](https://github.com/spinov001-art/free-apis-you-didnt-know-about) — 200+ free APIs by category
+- [npm Health Check](https://github.com/spinov001-art/npm-health-check) — Audit npm packages for health and security
+- [GitHub Portfolio Analyzer](https://github.com/spinov001-art/github-portfolio-analyzer) — Analyze developer profiles via API
+
+> **Hire me:** [spinov001-art.github.io](https://spinov001-art.github.io) | Spinov001@gmail.com
+
 ## Author
 
 [Alex Spinov](https://dev.to/0012303) | Spinov001@gmail.com
